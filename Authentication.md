@@ -30,12 +30,12 @@ _for encrypt methods refer to CryptoJS_
 
 ## Login by token
 ### Private
-### Post
+### GET
 ### URL
     api/token
-### Parameters
-    {
-     token: "ssslksjlaskjkjsckldsjudshkuhuygt67576uygiuewhiey98e7329^&%^$%YTHJ"
+### HEADER
+    header: {
+     Authorization: 'Bearer {token}'
     }
 
 ### Response
