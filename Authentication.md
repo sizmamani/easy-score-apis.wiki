@@ -1,11 +1,11 @@
 ## Login by username and password
 
-### Public (No token needed, secure by a dummy secret key like 'maleki')
+### Public 
 ### Post
     /api/login 
 ### Parameters 
     {
-     secret_key: 'maleki',
+     secret_key: 'maleki',  (No token needed, secure by a dummy secret key like 'maleki')
      username : 'user@demo.com',
      password: '*******' (encrypted password)
     }
